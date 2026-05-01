@@ -6,3 +6,5 @@ plotly
 wordcloud
 matplotlib
 sentence-transformers
+torch
+torchvision
