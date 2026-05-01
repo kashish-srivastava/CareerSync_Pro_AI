@@ -1,0 +1,11 @@
+Job_ID,Job_Title,Required_Skills,Experience_Level,Salary_Estimate
+1,Data Scientist,"Python, Machine Learning, SQL, Statistics, Pandas, Scikit-learn",Entry Level,"₹8,00,000"
+2,Web Developer,"HTML, CSS, JavaScript, React, Node.js, MongoDB",Junior,"₹6,00,000"
+3,Python Developer,"Python, Django, Flask, REST APIs, PostgreSQL, Git",Mid Level,"₹10,00,000"
+4,Data Analyst,"Excel, Tableau, SQL, Power BI, Python, Data Cleaning",Entry Level,"₹5,50,000"
+5,DevOps Engineer,"Docker, Kubernetes, AWS, Linux, Jenkins, CI/CD",Mid Level,"₹12,00,000"
+6,Machine Learning Engineer,"PyTorch, TensorFlow, Computer Vision, Deep Learning, Python",Senior,"₹15,00,000"
+7,Backend Engineer,"Java, Spring Boot, Microservices, MySQL, System Design",Junior,"₹9,00,000"
+8,UI/UX Designer,"Figma, Adobe XD, User Research, Prototyping, Wireframing",Entry Level,"₹5,00,000"
+9,Cybersecurity Analyst,"Network Security, Ethical Hacking, Firewall, SIEM, Linux",Junior,"₹7,50,000"
+10,Cloud Architect,"Azure, Cloud Computing, Serverless, Networking, Terraform",Senior,"₹20,00,000"
