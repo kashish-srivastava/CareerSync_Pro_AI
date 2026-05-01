@@ -1,8 +1,0 @@
-streamlit
-streamlit-option_menu
-pdfplumber
-pandas
-plotly
-wordcloud
-matplotlib
-sentence-transformers
